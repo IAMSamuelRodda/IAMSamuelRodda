@@ -27,11 +27,11 @@ Want to do this work open source. Working on a migration. Fresh public repo inco
 
 ## How I got here
 
-- Studied mechanical engineering. Depressing.
+- Studied mechanical engineering.
 - Went into live event setups instead.
 - Met my wife.
 - Moved for work in renewables construction. Less crazy hours.
-- Four years of that. Disillusioning.
+- Four years of that.
 - Did call centre customer support.
 - Managed community for an indie gaming studio.
 - Pick up work selling marketing to restaurant owners.
